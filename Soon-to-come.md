@@ -18,7 +18,7 @@ Hopefully I would like to implement these in the future in my own spare time!
 
 Idea's that might make it into the program (Possibly)
 
+* Drag n' drop images to convert into ASCII 
+* Drag n' drop feature's for text files
 * Border less window
 * Transparent window
-* Drag n' drop feature's for text files
-* Drag n' drop images to convert into ASCII 
