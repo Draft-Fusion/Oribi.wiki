@@ -9,6 +9,7 @@ Hopefully I would like to implement these in the future in my own spare time!
 * Saved theme's of both my preferences and your own custom ones
 * Built in music player _(Can use local files / Urls)_
 * Tab / Space viewer with custom colors
+* Selected / highlighted text colors
 * In editor text typing speed
 * Built in calculator
 * Loading bar
