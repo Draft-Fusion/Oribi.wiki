@@ -11,8 +11,8 @@ Hopefully I would like to implement these in the future in my own spare time!
 * Tab / Space viewer with custom colors
 * In editor text typing speed
 * Built in calculator
-* Font styles
 * Loading bar
+* Font styles
 
 
 ***
